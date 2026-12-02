@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 # Mục 4.1.2 – chạy trang tĩnh bằng image nginx có sẵn.
 # Script chạy được nhiều lần liên tiếp mà không lỗi.
 SITE_DIR="$(cd "$(dirname "$0")" && pwd)/site"
